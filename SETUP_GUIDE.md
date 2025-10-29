@@ -10,7 +10,7 @@ cd backend
 # Install dependencies
 npm install
 
-# Create .env file with this content:
+# Create .env file with these variables:
 # PORT
 # MONGODB_URI
 
